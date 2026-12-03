@@ -5,6 +5,7 @@
 
 <a href="https://www.linkedin.com/in/naveed-shareef-shaik-99bb87341/"><img src="./assets/cta-linkedin.svg" height="50" alt="LinkedIn" /></a>
 <a href="mailto:naveedshareef.shaik24@gmail.com"><img src="./assets/cta-contact.svg" height="50" alt="Contact me" /></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=naveedshareef.shaik24%40gmail.com"><img src="./assets/cta-gmail.svg" height="50" alt="Open Gmail compose" /></a>
 <a href="https://github.com/naveed24?tab=repositories"><img src="./assets/cta-projects.svg" height="50" alt="Repositories" /></a>
 
 <br />
@@ -90,6 +91,7 @@ I value clean code, reliable APIs, thoughtful system design and software that is
 **Open to building meaningful software with a strong engineering team.**
 
 <a href="mailto:naveedshareef.shaik24@gmail.com"><img src="./assets/cta-talk.svg" height="50" alt="Send me an email" /></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=naveedshareef.shaik24%40gmail.com"><img src="./assets/cta-gmail.svg" height="50" alt="Open Gmail compose" /></a>
 <a href="https://www.linkedin.com/in/naveed-shareef-shaik-99bb87341/"><img src="./assets/cta-connect.svg" height="50" alt="Connect on LinkedIn" /></a>
 
 <sub>Always learning. Always building.</sub>
