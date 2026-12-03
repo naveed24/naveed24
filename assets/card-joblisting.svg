@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="React JobListing — A responsive developer job board">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#14141d"/><stop offset="1" stop-color="#1e1c2b"/></linearGradient><radialGradient id="g"><stop stop-color="#392a61"/><stop offset="1" stop-color="#392a61" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="480" height="220" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="480" height="220" fill="url(#bg)"/><ellipse cx="422" cy="101" rx="155" ry="145" fill="url(#g)"/><path d="M0 0H480" stroke="#b7a1ff" stroke-width="5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="22" y="34" fill="#b7a1ff" font-size="11" font-weight="700" letter-spacing=".7">FULL STACK / WEB APPLICATION</text><text x="458" y="34" text-anchor="end" fill="#b1a9c0" font-size="12">02</text>
+<text x="21" y="94" fill="#faf9ff" font-size="29" font-weight="700" letter-spacing="-.8">React JobListing</text>
+<text x="22" y="120" fill="#d3cfdd" font-size="13.5">A responsive developer job board</text>
+<path d="M22 160H458" stroke="#fff" stroke-opacity=".12"/>
+<text x="22" y="186" fill="#b7a1ff" font-size="11" letter-spacing=".2" font-weight="700">REACT · VITE · TAILWIND · REST API</text>
+<text x="458" y="202" text-anchor="end" fill="#f5f2ff" font-size="12" font-weight="700">EXPLORE ↗</text>
+</g><rect x="339" y="66" width="114" height="83" rx="10" fill="#242036" stroke="#b7a1ff" stroke-opacity=".7"/><path d="M339 84h114" stroke="#b7a1ff" stroke-opacity=".5"/><circle cx="350" cy="75" r="2" fill="#b7a1ff"/><circle cx="358" cy="75" r="2" fill="#b7a1ff"/><rect x="350" y="94" width="44" height="42" rx="4" fill="#b7a1ff" opacity=".25"/><path d="M403 101h36m-36 10h26m-26 10h32" stroke="#b7a1ff" stroke-width="3" stroke-linecap="round"/><rect x="403" y="130" width="22" height="5" rx="2.5" fill="#b7a1ff"/></g><rect x=".8" y=".8" width="478.4" height="218.4" rx="20" stroke="#b7a1ff" stroke-opacity=".3" fill="none" stroke-width="1.6"/></svg>
