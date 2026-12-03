@@ -75,9 +75,11 @@ I value clean code, reliable APIs, thoughtful system design and software that is
 
 <div align="center">
 
-<a href="https://github.com/naveed24?tab=overview"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=naveed24&amp;bg_color=14141d&amp;color=c9fb91&amp;line=b7a1ff&amp;point=c9fb91&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity&amp;radius=12" alt="GitHub contribution activity graph" /></a>
+<a href="https://github.com/naveed24?tab=overview"><img width="100%" src="./assets/activity-card.svg" alt="View live GitHub contribution activity, commits and open-source work on my profile" /></a>
 
 [View contribution history](https://github.com/naveed24?tab=overview) &nbsp; · &nbsp; [Browse repositories](https://github.com/naveed24?tab=repositories)
+
+<sub>The live contribution calendar is available in the native GitHub activity section below this README.</sub>
 
 </div>
 
