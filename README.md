@@ -3,9 +3,9 @@
 
 <img src="./assets/portfolio-hero.svg" width="100%" alt="Naveed Shareef — Software Development Engineer. Open to work. Full stack, system design and distributed systems." />
 
-<a href="https://www.linkedin.com/in/naveed-shareef-shaik-99bb87341/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:naveedshareef.shaik24@gmail.com"><img src="https://img.shields.io/badge/Contact_me-252333?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Contact me" /></a>
-<a href="https://github.com/naveed24?tab=repositories"><img src="https://img.shields.io/badge/Repositories-7652D6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
+<a href="https://www.linkedin.com/in/naveed-shareef-shaik-99bb87341/"><img src="./assets/cta-linkedin.svg" height="50" alt="LinkedIn" /></a>
+<a href="mailto:naveedshareef.shaik24@gmail.com"><img src="./assets/cta-contact.svg" height="50" alt="Contact me" /></a>
+<a href="https://github.com/naveed24?tab=repositories"><img src="./assets/cta-projects.svg" height="50" alt="Repositories" /></a>
 
 <br />
 
@@ -29,7 +29,7 @@ A selection of applications and systems I've built or am actively developing. Se
 <a href="https://github.com/naveed24/flowforge-platform"><img width="49%" src="./assets/card-flowforge.svg" alt="FlowForge — durable workflow orchestration, in development. Explore repository." /></a>
 <a href="https://github.com/naveed24/sentinelops-platform"><img width="49%" src="./assets/card-sentinelops.svg" alt="SentinelOps — service health and incident management, in development. Explore repository." /></a>
 
-<p><a href="https://react-joblisting.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-React_JobListing-c9fb91?style=flat-square&amp;logo=vercel&amp;logoColor=white&amp;labelColor=252333" alt="Open React JobListing live application" /></a></p>
+<p><a href="https://react-joblisting.vercel.app/"><img src="./assets/cta-demo.svg" height="50" alt="Open React JobListing live application" /></a></p>
 </div>
 
 <details>
@@ -87,8 +87,8 @@ I value clean code, reliable APIs, thoughtful system design and software that is
 
 **Open to building meaningful software with a strong engineering team.**
 
-<a href="mailto:naveedshareef.shaik24@gmail.com"><img src="https://img.shields.io/badge/Let's_talk-252333?style=for-the-badge&amp;logo=gmail&amp;logoColor=c9fb91" alt="Send me an email" /></a>
-<a href="https://www.linkedin.com/in/naveed-shareef-shaik-99bb87341/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-7652D6?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="mailto:naveedshareef.shaik24@gmail.com"><img src="./assets/cta-talk.svg" height="50" alt="Send me an email" /></a>
+<a href="https://www.linkedin.com/in/naveed-shareef-shaik-99bb87341/"><img src="./assets/cta-connect.svg" height="50" alt="Connect on LinkedIn" /></a>
 
 <sub>Always learning. Always building.</sub>
 
