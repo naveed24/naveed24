@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Naveed Shareef — Software Development Engineer</title>
+<desc id="desc">A midnight navy portfolio banner with cyan and violet highlights, an abstract connected system, and a software engineering headline.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090F20"/><stop offset="1" stop-color="#171C3D"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5EEAD4"/><stop offset="1" stop-color="#A5B4FC"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#6366F1" stop-opacity=".25"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#93C5FD" stroke-opacity=".07"/></pattern>
+ <clipPath id="clip"><rect x="1" y="1" width="998" height="298" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1000" height="300" fill="url(#bg)"/>
+ <rect width="1000" height="300" fill="url(#grid)"/>
+ <ellipse cx="818" cy="125" rx="260" ry="235" fill="url(#glow)"/>
+ <rect x="0" y="0" width="1000" height="4" fill="url(#accent)"/>
+ <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+  <circle cx="48" cy="43" r="5" fill="#5EEAD4"/><text x="64" y="48" fill="#A5F3FC" font-size="13" letter-spacing="2">ENGINEERING PORTFOLIO / 01</text>
+  <text x="948" y="48" text-anchor="end" fill="#94A3B8" font-size="12" letter-spacing="1">INDIA · OPEN TO WORK</text>
+ </g>
+ <text x="44" y="115" font-family="Segoe UI, Arial, sans-serif" fill="#F8FAFC" font-size="54" font-weight="700" letter-spacing="-1.5">Naveed Shareef</text>
+ <text x="47" y="157" font-family="Segoe UI, Arial, sans-serif" fill="url(#accent)" font-size="27" font-weight="600">Software Development Engineer</text>
+ <text x="48" y="192" font-family="Segoe UI, Arial, sans-serif" fill="#CBD5E1" font-size="16">Building software across interfaces, services and infrastructure.</text>
+ <g font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#D1D5DB">
+  <rect x="47" y="222" width="132" height="32" rx="8" fill="#172B3D" stroke="#2E6669"/><text x="113" y="242" text-anchor="middle">FULL STACK</text>
+  <rect x="190" y="222" width="169" height="32" rx="8" fill="#20253F" stroke="#4F5489"/><text x="274" y="242" text-anchor="middle">DISTRIBUTED SYSTEMS</text>
+  <rect x="370" y="222" width="139" height="32" rx="8" fill="#20253F" stroke="#4F5489"/><text x="439" y="242" text-anchor="middle">SYSTEM DESIGN</text>
+ </g>
+ <g transform="translate(684 77)" fill="none">
+  <path d="M0 71H48M123 71H170M85 34V12H170M85 109V132H170" stroke="#64748B" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <rect x="48" y="34" width="75" height="75" rx="15" fill="#162B3D" stroke="#5EEAD4" stroke-width="1.6"/>
+  <path d="M77 58l-12 13 12 13m16-26l12 13-12 13m-4-32l-7 38" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#1D2444" stroke="#818CF8"><rect x="170" y="0" width="76" height="25" rx="6"/><rect x="170" y="58" width="76" height="25" rx="6"/><rect x="170" y="119" width="76" height="25" rx="6"/></g>
+  <g font-family="Consolas, monospace" font-size="11" fill="#C7D2FE" text-anchor="middle"><text x="208" y="16">UI</text><text x="208" y="74">API</text><text x="208" y="135">DATA</text></g>
+  <circle cx="0" cy="71" r="5" fill="#5EEAD4"/><circle cx="170" cy="12" r="3" fill="#A5B4FC"/><circle cx="170" cy="71" r="3" fill="#A5B4FC"/><circle cx="170" cy="132" r="3" fill="#A5B4FC"/>
+ </g>
+ <text x="948" y="267" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#94A3B8" letter-spacing="1.3">DESIGN · BUILD · ITERATE</text>
+</g>
+<rect x=".75" y=".75" width="998.5" height="298.5" rx="22" fill="none" stroke="#475569" stroke-opacity=".65" stroke-width="1.5"/>
+</svg>
