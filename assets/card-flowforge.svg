@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="FlowForge — Durable workflow orchestration">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#14141d"/><stop offset="1" stop-color="#1e1c2b"/></linearGradient><radialGradient id="g"><stop stop-color="#1c4054"/><stop offset="1" stop-color="#1c4054" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="480" height="220" rx="20"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="480" height="220" fill="url(#bg)"/><ellipse cx="422" cy="101" rx="155" ry="145" fill="url(#g)"/><path d="M0 0H480" stroke="#8be5ff" stroke-width="5"/>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0e1725"/><stop offset="1" stop-color="#17283a"/></linearGradient><radialGradient id="g"><stop stop-color="#1b435a"/><stop offset="1" stop-color="#1b435a" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="480" height="220" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="480" height="220" fill="url(#bg)"/><ellipse cx="422" cy="101" rx="155" ry="145" fill="url(#g)"/><path d="M0 0H480" stroke="#7edbff" stroke-width="5"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<text x="22" y="34" fill="#8be5ff" font-size="11" font-weight="700" letter-spacing=".7">PLATFORM / IN DEVELOPMENT</text><text x="458" y="34" text-anchor="end" fill="#b1a9c0" font-size="12">03</text>
-<text x="21" y="94" fill="#faf9ff" font-size="32" font-weight="700" letter-spacing="-.8">FlowForge</text>
-<text x="22" y="120" fill="#d3cfdd" font-size="13.5">Durable workflow orchestration</text>
+<text x="22" y="34" fill="#7edbff" font-size="11" font-weight="700" letter-spacing=".7">PLATFORM / IN DEVELOPMENT</text><text x="458" y="34" text-anchor="end" fill="#9db1c8" font-size="12">03</text>
+<text x="21" y="94" fill="#f6faff" font-size="32" font-weight="700" letter-spacing="-.8">FlowForge</text>
+<text x="22" y="120" fill="#c6d7e8" font-size="13.5">Durable workflow orchestration</text>
 <path d="M22 160H458" stroke="#fff" stroke-opacity=".12"/>
-<text x="22" y="186" fill="#8be5ff" font-size="11" letter-spacing=".2" font-weight="700">JAVA · SPRING BOOT · POSTGRESQL</text>
-<text x="458" y="202" text-anchor="end" fill="#f5f2ff" font-size="12" font-weight="700">EXPLORE ↗</text>
-</g><g stroke="#8be5ff" stroke-width="1.7" fill="none"><path d="M353 105h26l27-31h35M379 105l27 31h35"/></g><g fill="#183445" stroke="#8be5ff" stroke-width="1.5"><rect x="335" y="91" width="27" height="27" rx="7"/><rect x="398" y="61" width="27" height="27" rx="7"/><rect x="398" y="123" width="27" height="27" rx="7"/></g><circle cx="448" cy="74" r="7" fill="#8be5ff"/><circle cx="448" cy="136" r="7" fill="#8be5ff"/></g><rect x=".8" y=".8" width="478.4" height="218.4" rx="20" stroke="#8be5ff" stroke-opacity=".3" fill="none" stroke-width="1.6"/></svg>
+<text x="22" y="186" fill="#7edbff" font-size="11" letter-spacing=".2" font-weight="700">JAVA · SPRING BOOT · POSTGRESQL</text>
+<text x="458" y="202" text-anchor="end" fill="#eef7ff" font-size="12" font-weight="700">EXPLORE ↗</text>
+</g><g stroke="#7edbff" stroke-width="1.7" fill="none"><path d="M353 105h26l27-31h35M379 105l27 31h35"/></g><g fill="#163649" stroke="#7edbff" stroke-width="1.5"><rect x="335" y="91" width="27" height="27" rx="7"/><rect x="398" y="61" width="27" height="27" rx="7"/><rect x="398" y="123" width="27" height="27" rx="7"/></g><circle cx="448" cy="74" r="7" fill="#7edbff"/><circle cx="448" cy="136" r="7" fill="#7edbff"/></g><rect x=".8" y=".8" width="478.4" height="218.4" rx="20" stroke="#7edbff" stroke-opacity=".3" fill="none" stroke-width="1.6"/></svg>
