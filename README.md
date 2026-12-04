@@ -22,13 +22,15 @@ I'm a **Software Development Engineer (SDE)** with approximately one year of pro
 
 ## Selected work
 
-A selection of applications and systems I've built or am actively developing. Select any card to explore the source code.
+A selection of applications and systems I've built or am actively developing. Select any card to explore the repository (private projects require access).
 
 <div align="center">
 <a href="https://github.com/naveed24/aegispay-platform"><img width="49%" src="./assets/card-aegispay.svg" alt="AegisPay — event-driven payments and fraud detection, with Java, Spring Boot, Kafka and Redis. Explore repository." /></a>
 <a href="https://github.com/naveed24/react-joblisting"><img width="49%" src="./assets/card-joblisting.svg" alt="React JobListing — responsive developer job board with React, Vite, Tailwind CSS and REST APIs. Explore repository." /></a>
 <a href="https://github.com/naveed24/flowforge-platform"><img width="49%" src="./assets/card-flowforge.svg" alt="FlowForge — durable workflow orchestration, in development. Explore repository." /></a>
 <a href="https://github.com/naveed24/sentinelops-platform"><img width="49%" src="./assets/card-sentinelops.svg" alt="SentinelOps — service health and incident management, in development. Explore repository." /></a>
+
+<a href="https://github.com/naveed24/geofencing-system"><img width="49%" src="./assets/card-geotrack.svg" alt="GeoTrack — real-time geofencing and fleet monitoring with Go, React, PostGIS and WebSockets. Private repository, access required." /></a>
 
 <p><a href="https://react-joblisting.vercel.app/"><img src="./assets/cta-demo.svg" height="50" alt="Open React JobListing live application" /></a></p>
 </div>
@@ -39,6 +41,7 @@ A selection of applications and systems I've built or am actively developing. Se
 - **[AegisPay](https://github.com/naveed24/aegispay-platform):** Idempotent APIs, event-driven payment processing, transactional outbox, risk checks and a double-entry ledger.
 - **[React JobListing](https://github.com/naveed24/react-joblisting):** Reusable UI components, client-side routing, listing management and REST API integration with separate frontend and backend deployment.
 - **[FlowForge](https://github.com/naveed24/flowforge-platform):** Workflow DAG validation, persisted execution state and durable retry scheduling. In development.
+- **[GeoTrack / Geofencing](https://github.com/naveed24/geofencing-system):** Polygon-based geofence detection with PostGIS, React fleet dashboard, GPS location processing, WebSocket entry/exit alerts and Docker Compose. Private source repository; access required.
 - **[SentinelOps](https://github.com/naveed24/sentinelops-platform):** Service registration, persistent operational data, health endpoints and Prometheus metrics. In development.
 
 </details>
